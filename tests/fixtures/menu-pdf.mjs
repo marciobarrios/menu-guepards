@@ -1,4 +1,7 @@
 // A small valid school-style menu grid, generated locally without external data.
+// A page is either one dish repeated across a Monday–Friday row, or a grid of
+// week rows (top to bottom) whose cells hold a dish or "" for a blank day.
+/** @param {string} [title] @param {(string | string[][])[]} [pages] */
 export function menuPdf(title = "octubre 2026", pages = ["- Test dish"]) {
   const objects = [
     "<< /Type /Catalog /Pages 2 0 R >>",
@@ -7,9 +10,10 @@ export function menuPdf(title = "octubre 2026", pages = ["- Test dish"]) {
     `<< /Title (${title}) >>`,
   ];
   for (const [i, dish] of pages.entries()) {
-    const stream = [50, 150, 250, 350, 450].map(x =>
-      `BT /F1 12 Tf ${x} 700 Td (${dish}) Tj ET`
-    ).join("\n") + "\n";
+    const rows = Array.isArray(dish) ? dish : [Array(5).fill(dish)];
+    const stream = rows.flatMap((row, r) => row.map((cell, c) =>
+      cell ? `BT /F1 12 Tf ${50 + c * 100} ${700 - r * 100} Td (${cell}) Tj ET` : ""
+    )).filter(Boolean).join("\n") + "\n";
     objects.push(
       `<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents ${6 + i * 2} 0 R >>`,
       `<< /Length ${Buffer.byteLength(stream)} >>\nstream\n${stream}endstream`,
