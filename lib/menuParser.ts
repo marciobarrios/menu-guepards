@@ -10,17 +10,27 @@ interface TextItem {
 }
 
 // Non-dish content markers
-const SKIP_MARKERS = ["@", "ESCOLA", "MARTORELL", "BASAL", "SOPARS", "GASTRONOMIA", "FESTIU"];
+const SKIP_MARKERS = ["@", "ESCOLA", "MARTORELL", "BASAL", "SOPARS", "GASTRONOMIA", "FESTIU", "VACANCES"];
 
 /**
- * Find the first Monday of the month.
+ * Day of the month shown in the Monday column of the grid's first row.
+ *
+ * The school's PDFs are month calendars: when the month starts on a weekday,
+ * the first row is the week containing day 1, with the days before it blank
+ * (e.g. December 2026 starts on Tuesday, so its first row's Monday is blank).
+ * When day 1 is on a weekend, the first row starts on the first Monday.
+ * The result can be <= 0 (a day of the previous month).
+ *
+ * If the first row has a dish before day 1's column, that row cannot be the
+ * week of day 1, so the grid starts at the first Monday instead.
  */
-function getFirstMonday(year: number, month: number): number {
-  for (let d = 1; d <= 7; d++) {
-    const date = new Date(year, month - 1, d);
-    if (date.getDay() === 1) return d;
-  }
-  return 1;
+function getGridStartDay(year: number, month: number, firstRowCols: Set<number>): number {
+  const weekday = new Date(year, month - 1, 1).getDay(); // 0 = Sunday
+  const firstMonday = 1 + ((8 - weekday) % 7);
+  if (weekday === 0 || weekday === 6) return firstMonday;
+  const firstDayCol = weekday - 1;
+  const hasDishBeforeDayOne = Array.from(firstRowCols).some((col) => col < firstDayCol);
+  return hasDishBeforeDayOne ? firstMonday : 1 - firstDayCol;
 }
 
 /**
@@ -245,13 +255,18 @@ function parseGrid(
   }
 
   // Map grid positions to calendar days
-  const firstMonday = getFirstMonday(year, month);
+  const firstRowCols = new Set(
+    anchorItems
+      .filter((item) => assignToRow(item.y, rowBoundaries) === 0)
+      .map((item) => assignToColumn(item.x, colLeftEdges))
+  );
+  const gridStartDay = getGridStartDay(year, month, firstRowCols);
   const daysInMonth = new Date(year, month, 0).getDate();
   const menus: DailyMenu[] = [];
 
   for (const [key, cellItems] of Array.from(grid.entries())) {
     const [row, col] = key.split(",").map(Number);
-    const day = firstMonday + row * 7 + col;
+    const day = gridStartDay + row * 7 + col;
 
     if (day < 1 || day > daysInMonth) continue;
 

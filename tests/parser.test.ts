@@ -51,3 +51,24 @@ it("still rejects a known wrong period for manual uploads", async () => {
   expect(result.success).toBe(false);
   expect(result.error).toContain("octubre 2026");
 });
+
+it("starts the grid at the week of day 1 when the month starts midweek", async () => {
+  // Desembre 2026 starts on Tuesday: the first row's Monday is blank.
+  const grid = [
+    ["", "- Dec 1", "- Dec 2", "- Dec 3", "- Dec 4"],
+    ["- Dec 7", "- Dec 8", "- Dec 9", "- Dec 10", "- Dec 11"],
+  ];
+  const result = await parsePdfBuffer(menuPdf("desembre 2026", [grid]), 2026, 12);
+  expect(result.menus?.map(m => [m.day, m.dishes[0]])).toEqual(
+    [1, 2, 3, 4, 7, 8, 9, 10, 11].map(day => [day, `Dec ${day}`]),
+  );
+});
+
+it("ignores the end-of-term banner below the last week", async () => {
+  const grid = [
+    ["", "Dec 1", "Dec 2", "Dec 3", "Dec 4"],
+    ["Dec 7", "", "BONES VACANCES!!", "", ""],
+  ];
+  const result = await parsePdfBuffer(menuPdf("desembre 2026", [grid]), 2026, 12);
+  expect(result.menus?.map(m => m.day)).toEqual([1, 2, 3, 4, 7]);
+});
