@@ -107,5 +107,95 @@
       ]
     }
   ],
-  "dinner": []
+  "dinner": [
+    {
+      "day": 1,
+      "dishes": [
+        "Daus de carbassa i remolatxa, cols de Brussel·les i bròquil al forn",
+        "Pollastre al forn amb farigola i romaní"
+      ]
+    },
+    {
+      "day": 2,
+      "dishes": [
+        "Amanida d'escarola, tonyina i pera",
+        "Guisat de cigrons amb patates, xampinyons i brou d'au"
+      ]
+    },
+    {
+      "day": 3,
+      "dishes": [
+        "Crema de naps i pastanaga",
+        "Llom de porc a la mostassa"
+      ]
+    },
+    {
+      "day": 4,
+      "dishes": [
+        "Fideus d'arròs amb verdures saltades al wok amb salsa de soja, daus de pollastre i ous estrellats"
+      ]
+    },
+    {
+      "day": 9,
+      "dishes": [
+        "Sopa minestrone de quinoa i verduretes picades",
+        "Pollastre guisat amb ceba i rossinyols"
+      ]
+    },
+    {
+      "day": 10,
+      "dishes": [
+        "Bròquil al vapor i saltat amb allets i oli d'oliva",
+        "Sípia a la planxa amb all i julivert"
+      ]
+    },
+    {
+      "day": 11,
+      "dishes": [
+        "Pa amb tomàquet amb amanida de canonges i olives",
+        "Truita de patates"
+      ]
+    },
+    {
+      "day": 14,
+      "dishes": [
+        "Bledes i patata bullida",
+        "Hamburguesa de vedella amb enciam, ceba morada i ravanets encurtits"
+      ]
+    },
+    {
+      "day": 15,
+      "dishes": [
+        "Guisat de mongeta blanca amb moniato, porros, pastanaga i ou dur com a plat únic"
+      ]
+    },
+    {
+      "day": 16,
+      "dishes": [
+        "Crema de carbassa",
+        "Salmó a la napolitana al forn (amb salsa de tomàquet i formatge)"
+      ]
+    },
+    {
+      "day": 17,
+      "dishes": [
+        "Coliflor gratinada al forn",
+        "Pollastre arrebossat amb amanida de pastanaga, remolatxa i poma"
+      ]
+    },
+    {
+      "day": 18,
+      "dishes": [
+        "Amanida d'escarola, magrana i nous",
+        "Espaguetis a la carbonara"
+      ]
+    },
+    {
+      "day": 21,
+      "dishes": [
+        "Crema d'espinacs",
+        "Ous ferrats amb butifarra i patates fregides"
+      ]
+    }
+  ]
 }
