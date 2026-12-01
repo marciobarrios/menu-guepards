@@ -1,0 +1,111 @@
+{
+  "year": 2026,
+  "month": 12,
+  "lunch": [
+    {
+      "day": 1,
+      "dishes": [
+        "Espaguetis a la bolonyesa de llenties",
+        "Gall dindi al forn amb escarola i olives",
+        "Fruita de temporada"
+      ]
+    },
+    {
+      "day": 2,
+      "dishes": [
+        "Crema de carbassa i mongeta blanca",
+        "Paella de peix",
+        "Fruita de temporada"
+      ]
+    },
+    {
+      "day": 3,
+      "dishes": [
+        "Espinacs gratinats al forn amb beixamel",
+        "Contracuixa de pollastre al forn amb enciam i remolatxa",
+        "Iogurt ecològic natural La Selvatana"
+      ]
+    },
+    {
+      "day": 4,
+      "dishes": [
+        "Sopa de brou d'au amb pistons i cigrons",
+        "Salmó al forn amb ceba i patates",
+        "Fruita de temporada"
+      ]
+    },
+    {
+      "day": 9,
+      "dishes": [
+        "Arròs amb sofregit de tomàquet i ceba",
+        "Truita de formatge amb pastanaga ratllada i olives",
+        "Fruita de temporada"
+      ]
+    },
+    {
+      "day": 10,
+      "dishes": [
+        "Trinxat de la Cerdanya: col, patata i baicon",
+        "Fricandó de vedella",
+        "Fruita de temporada"
+      ]
+    },
+    {
+      "day": 11,
+      "dishes": [
+        "Cigrons estofats amb verduretes",
+        "Pollastre rostit al forn amb enciam i pastanaga",
+        "Iogurt ecològic natural La Selvatana"
+      ]
+    },
+    {
+      "day": 14,
+      "dishes": [
+        "Arròs integral amb verduretes",
+        "Ous durs amb salsa de tomàquet al forn",
+        "Fruita de temporada"
+      ]
+    },
+    {
+      "day": 15,
+      "dishes": [
+        "Rostit de col i carbassa",
+        "Butifarra de porc amb mongeta blanca saltada a l'allet",
+        "Fruita de temporada"
+      ]
+    },
+    {
+      "day": 16,
+      "dishes": [
+        "Macarrons integrals amb sofregit de ceba, pastanaga i tomàquet",
+        "Hummus de cigrons amb bastonets de pastanaga",
+        "Fruita de temporada"
+      ]
+    },
+    {
+      "day": 17,
+      "dishes": [
+        "Guisat de llenties amb verdures de temporada",
+        "Bunyols de peix amb remolatxa i pastanaga",
+        "Iogurt ecològic natural La Selvatana"
+      ]
+    },
+    {
+      "day": 18,
+      "dishes": [
+        "Crema de verdures de temporada",
+        "Contracuixa de pollastre al forn amb patates",
+        "Fruita de temporada"
+      ]
+    },
+    {
+      "day": 21,
+      "dishes": [
+        "Sopa de Nadal amb Galets",
+        "Pollastre rostit",
+        "Turró de xocolata"
+      ]
+    }
+  ],
+  "dinner": []
+}
