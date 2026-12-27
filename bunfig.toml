@@ -1,0 +1,5 @@
+[test]
+# Stops tests from sending Telegram messages, fetching PDFs or writing to GitHub.
+preload = ["./tests/setup.ts"]
+clearMocks = true
+restoreMocks = true

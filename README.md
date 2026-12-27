@@ -72,6 +72,10 @@ writes fail on a SHA conflict, so retry after reloading the latest menu.
 
 ## Development checks
 
+Tests, lint and type checks run on Bun's built-in tools, so install
+[Bun](https://bun.com) 1.5.0 or later. npm still manages dependencies, and the app
+and integration check still run on Node.js.
+
 ```sh
 npm ci
 npm test
