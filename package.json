@@ -6,9 +6,9 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "next lint",
-    "test": "vitest run",
-    "typecheck": "tsc --noEmit",
+    "lint": "bun lint",
+    "test": "bun test --parallel",
+    "typecheck": "bun check",
     "test:integration": "node tests/integration/cache-smoke.mjs"
   },
   "dependencies": {

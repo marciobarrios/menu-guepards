@@ -5,6 +5,7 @@ Daily school menu notification system via Telegram with web interface for PDF up
 ## Tech Stack
 
 - Next.js 14 (App Router), TypeScript, Tailwind CSS
+- npm for dependencies, Node.js runtime; Bun 1.5+ for tests, lint and type checks
 - Vercel (hosting + cron), Telegram Bot API, GitHub API (data persistence)
 
 ## Project Structure
@@ -52,3 +53,5 @@ pdfs/                # Uploaded PDFs (gitignored)
 - Manual menu upload: Web UI
 - Test send: "Send Now" button
 - Dev server: `npm run dev`
+- Checks: `npm test` (`bun test`, config in `bunfig.toml`), `npm run lint` (`bun lint`), `npm run typecheck` (`bun check`)
+- Tests import from `vitest`: Bun runs them, the `vitest` package only provides types
