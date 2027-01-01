@@ -1,0 +1,237 @@
+{
+  "year": 2027,
+  "month": 1,
+  "lunch": [
+    {
+      "day": 1,
+      "dishes": [
+        "Arròs amb tomàquet",
+        "Truita de formatge amb pastanaga ratllada i olives",
+        "Iogurt natural La Selvatana"
+      ]
+    },
+    {
+      "day": 4,
+      "dishes": [
+        "Arròs integral amb sofregit de porros, pastanaga i coliflor",
+        "Daus de gall dindi saltats amb allet",
+        "Fruita de temporada"
+      ]
+    },
+    {
+      "day": 5,
+      "dishes": [
+        "Guisat de llenties amb verdures de temporada",
+        "Bunyols de peix amb enciam i olives",
+        "Fruita de temporada"
+      ]
+    },
+    {
+      "day": 6,
+      "dishes": [
+        "Sopa de brou vegetal amb pistons, pastanaga i patata",
+        "Mandonguilles vegetals guisades",
+        "Fruita de temporada"
+      ]
+    },
+    {
+      "day": 7,
+      "dishes": [
+        "Cigrons amb espinacs",
+        "Pollastre arrebossat amb escarola i pastanaga",
+        "Iogurt natural La Selvatana"
+      ]
+    },
+    {
+      "day": 8,
+      "dishes": [
+        "Crema de calçots",
+        "Ous durs amb salsa de tomàquet al forn",
+        "Fruita de temporada"
+      ]
+    },
+    {
+      "day": 11,
+      "dishes": [
+        "Espaguetis al pesto d'espinacs",
+        "Pollastre guisat amb enciam i pastanaga",
+        "Fruita de temporada"
+      ]
+    },
+    {
+      "day": 12,
+      "dishes": [
+        "Crema de llenties i verdures",
+        "Salmó al forn a la napolitana (amb salsa de tomàquet i formatge)",
+        "Fruita de temporada"
+      ]
+    },
+    {
+      "day": 13,
+      "dishes": [
+        "Guisat de mongeta blanca amb verdures de temporada",
+        "Gall dindi al forn amb escarola i olives",
+        "Fruita de temporada"
+      ]
+    },
+    {
+      "day": 14,
+      "dishes": [
+        "Cuscus amb ceba, pastanaga i alls tendres",
+        "Truita de patata amb enciam i raves",
+        "Iogurt natural La Selvatana"
+      ]
+    },
+    {
+      "day": 15,
+      "dishes": [
+        "Bròquil gratinat al forn amb beixamel",
+        "Fricandó de vedella",
+        "Fruita de temporada"
+      ]
+    },
+    {
+      "day": 18,
+      "dishes": [
+        "Guisat de llenties amb arròs i verdures de temporada",
+        "Hamburguesa de coliflor amb escarola i pastanaga",
+        "Fruita de temporada"
+      ]
+    },
+    {
+      "day": 19,
+      "dishes": [
+        "Rostit de col, patata i cigrons",
+        "Carn de porc i ceba caramelitzada",
+        "Iogurt natural La Selvatana"
+      ]
+    },
+    {
+      "day": 20,
+      "dishes": [
+        "Espirals integrals amb tomàquet, ceba i formatge",
+        "Lluç al forn amb all i julivert",
+        "Fruita de temporada"
+      ]
+    },
+    {
+      "day": 21,
+      "dishes": [
+        "Crema de porros",
+        "Paella de pollastre",
+        "Fruita de temporada MES DE L'ESCAROLA Rica en vitamines Ajuda a la digestió Hidratant"
+      ]
+    }
+  ],
+  "dinner": [
+    {
+      "day": 1,
+      "dishes": [
+        "Sopa minestrone amb verduretes i quinoa",
+        "Pollastre arrebossat amb amanida d'escarola, poma i nous"
+      ]
+    },
+    {
+      "day": 4,
+      "dishes": [
+        "Crema de carbassa amb formatge",
+        "Gall dindi guisat amb ceba i allet"
+      ]
+    },
+    {
+      "day": 5,
+      "dishes": [
+        "Cols de brusel·les al forn amb pebre vermell dolç, oli d'oliva i mel",
+        "Pollastre al forn amb patates"
+      ]
+    },
+    {
+      "day": 6,
+      "dishes": [
+        "Amanida d'enciam, taronja i olives",
+        "Suquet de peix"
+      ]
+    },
+    {
+      "day": 7,
+      "dishes": [
+        "Plat combinat: flors de carxofa i pernil salat amb truita de patates"
+      ]
+    },
+    {
+      "day": 8,
+      "dishes": [
+        "Pa amb tomàquet",
+        "Butifarra de porc amb mongetes blanques saltades"
+      ]
+    },
+    {
+      "day": 11,
+      "dishes": [
+        "Brou vegetal amb arròs",
+        "Salmó al forn amb llit de pastanaga i remolatxa"
+      ]
+    },
+    {
+      "day": 12,
+      "dishes": [
+        "Bròquil gratinat amb crostonets",
+        "Truita oberta amb verduretes"
+      ]
+    },
+    {
+      "day": 13,
+      "dishes": [
+        "Crema de porros i pera",
+        "Pollastre a la planxa amb endívies i raves envinagrats"
+      ]
+    },
+    {
+      "day": 14,
+      "dishes": [
+        "Amanida d'escarola, pera i formatge",
+        "Guisat de cigrons amb verdures de temporada"
+      ]
+    },
+    {
+      "day": 15,
+      "dishes": [
+        "Quiche d'espinacs com a plat únic"
+      ]
+    },
+    {
+      "day": 18,
+      "dishes": [
+        "Sopa d'hivern amb escarola",
+        "Daus de pollastre amb all i julivert"
+      ]
+    },
+    {
+      "day": 19,
+      "dishes": [
+        "Plat combinat: ous ferrats amb patates fregides i espàrrecs verds saltats"
+      ]
+    },
+    {
+      "day": 20,
+      "dishes": [
+        "Amanida d'escarola amb pastanaga i mandarina",
+        "Guisat de llenties amb xoriço"
+      ]
+    },
+    {
+      "day": 21,
+      "dishes": [
+        "Espinacs a la catalana",
+        "Bacallà a la vizcaína"
+      ]
+    },
+    {
+      "day": 22,
+      "dishes": [
+        "Taula de formatge i fruits secs",
+        "Macarrons a la bolonyesa gratinats al forn"
+      ]
+    }
+  ]
+}
